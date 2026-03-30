@@ -1,0 +1,17 @@
+{
+  "name": "qashaliot",
+  "version": "1.0.0",
+  "description": "QAShal-IoT — AI-assisted QA framework for agile teams",
+  "type": "module",
+  "scripts": {
+    "start":       "node qa.mjs",
+    "push":        "node scripts/push-tests.mjs",
+    "bug":         "node scripts/log-bug.mjs",
+    "classify":    "node scripts/classify-and-generate.mjs",
+    "report":      "node scripts/open-report.mjs",
+    "failed-bugs": "node scripts/log-failed-bugs.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Credentials — never commit these
+config/pat.js
+config/github-config.js
+
+# Generated report files
+report-*.html
+
+# Temporary artifact download files
+tmp-*.zip
+tmp-*-extract/
+
+# Cypress generated output
+cypress/results/
+cypress/screenshots/
+cypress/videos/
+
+# Node
+node_modules/
